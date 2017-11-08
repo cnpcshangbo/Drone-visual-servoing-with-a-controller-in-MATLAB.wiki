@@ -1,11 +1,13 @@
 Welcome to the Drone-visual-servoing-with-a-controller-in-MATLAB wiki!
-Setup Steps:
-There're two kinds of setting up:
+
+# There're two kinds of setting up:
 * One-host configuration: Install Gazebo and MATLAB on the same computer. This method has a higher hardware requirement.
 
 * Two-host configuration: Install Gazebo and MATLAB on different computers.
 
-For either configuration, the following steps need to be followed:
+# For either configuration, the following steps need to be followed:
+
+## Gazebo side:
 * Set up development environment according to 
 http://docs.erlerobotics.com/simulation/configuring_your_environment
 
@@ -18,6 +20,12 @@ git clone https://github.com/cnpcshangbo/ros_erle_pattern_follower
 cd ..; 
 catkin_make --pkg ros_erle_pattern_follower
 ```
+## MATLAB side:
+* Open Terminal.
+ 
+* Git clone https://github.com/cnpcshangbo/Drone-visual-servoing-with-a-controller-in-MATLAB.git
+
+* Launch MATLAB.
 
 * Install MATLAB Robotics System Toolbox
 https://www.mathworks.com/help/robotics/index.html?s_cid=doc_flyout
