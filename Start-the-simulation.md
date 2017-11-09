@@ -1,4 +1,3 @@
-# Start the simulation
 * Launch Ardupilot & Gazebo
 
 ```bash
