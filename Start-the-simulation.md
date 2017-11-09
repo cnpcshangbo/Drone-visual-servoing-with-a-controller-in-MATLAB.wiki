@@ -1,0 +1,60 @@
+# Start the simulation
+* Launch Ardupilot & Gazebo
+
+```bash
+Terminal 1:
+
+source ~/simulation/ros_catkin_ws/devel/setup.bash
+cd ~/simulation/ardupilot/ArduCopter
+../Tools/autotest/sim_vehicle.sh -j 4 -f Gazebo
+# Once MAVProxy has launched completely, load the parameters
+param load /home/bshang2/simulation/ardupilot/Tools/Frame_params/Erle-Copter.param
+# Change the "bshang2" to your username.
+
+Terminal 2:
+source ~/simulation/ros_catkin_ws/devel/setup.bash
+roslaunch ardupilot_sitl_gazebo_plugin erlecopter_mark.launch
+
+Terminal 1:
+mode GUIDED
+arm throttle
+takeoff 2
+param set SYSID_MYGCS 1
+```
+
+* Run this project in Terminal 3
+
+```bash
+source ~/simulation/ros_catkin_ws/devel/setup.bash
+rosrun ros_erle_pattern_follower ros_erle_pattern_follower
+```
+* Launch MATLAB and type command: "rosinit"
+* Run related Simulink file
+---------------------
+Launch MATLAB;
+On the MATLAB command line, execute the following:
+```matlab
+rosinit
+```
+Open this Simulink file (pattern_follow_body_frame.slx) and run the model.
+
+Support forums and chats
+------------------------
+
+Please ask your questions not related to bugs/feauture requests on:
+- [Erle Robotics Forum](http://forum.erlerobotics.com/)
+
+References:
+-----
+
+  - [Erle Robotics](www.erlerobotics.com)
+
+  - YouTube video for Simulating the package [![YouTube video](http://img.youtube.com/vi/xNengdC0_8s/0.jpg)](http://www.youtube.com/watch?v=xNengdC0_8s)
+
+  - [Learn how to make this work on Gazebo simulator](http://docs.erlerobotics.com/simulation/vehicles/erle_copter/tutorial_5).
+  
+  - [ros_erle_pattern_follower project](https://github.com/erlerobot/ros_erle_pattern_follower)
+
+  - [Get started with ROS in Simulink](https://www.mathworks.com/help/robotics/examples/get-started-with-ros-in-simulink.html)
+
+  - [Custom message type in MATLAB](https://www.mathworks.com/matlabcentral/answers/355617-robot-system-toolbox-doesn-t-support-the-message-type-mavros_msgs-positiontarget)
