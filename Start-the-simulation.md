@@ -42,10 +42,10 @@ Open this Simulink file and run the model.
 
 ### Simulink file explanation:
 
-pattern_follow_body_frame.slx - Basic P controller;
-body_frame_iopid.slx - IOPID controller;
-Test_velocity_setpoint.slx - Fixed velocity setpoint, for testing;
-iopid_clamping.slx - IOPID controller with anti-windup.
+* pattern_follow_body_frame.slx - Basic P controller;
+* body_frame_iopid.slx - IOPID controller;
+* Test_velocity_setpoint.slx - Fixed velocity setpoint, for testing;
+* iopid_clamping.slx - IOPID controller with anti-windup.
 
 Support forums and chats
 ------------------------
