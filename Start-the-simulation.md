@@ -43,9 +43,11 @@ Open this Simulink file and run the model.
 ### Simulink file explanation:
 
 * pattern_follow_body_frame.slx - Basic P controller;
-* body_frame_iopid.slx - IOPID controller;
+* body_frame_iopid.slx - IOPID controller with back-calculation anti-windup;
 * Test_velocity_setpoint.slx - Fixed velocity setpoint, for testing;
-* iopid_clamping.slx - IOPID controller with anti-windup.
+* iopid_clamping.slx - IOPID controller with clamping anti-windup. It still has serious actuator saturation after using clamping anti-windup.
+
+![to use back-calculation](https://user-images.githubusercontent.com/4831029/33306467-af84d4be-d44d-11e7-89dc-e5f92ef781eb.png)
 
 Support forums and chats
 ------------------------
