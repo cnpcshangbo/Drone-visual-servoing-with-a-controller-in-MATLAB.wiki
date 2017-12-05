@@ -44,6 +44,9 @@ Open this Simulink file and run the model.
 
 * pattern_follow_body_frame.slx - Basic P controller;
 * body_frame_iopid.slx - IOPID controller with back-calculation anti-windup; https://drive.google.com/file/d/0B2fvRttkMQIpUGVRdGNEMjV4UE0/view?usp=sharing
+The drone keeps avoiding the target, something needs to get negative. This issue is solved in iopid_back_calculation.slx
+
+* iopid_back_calculation - IOPID controller with back-calculation anti-windup;
 
 * Test_velocity_setpoint.slx - Fixed velocity setpoint, for testing;
 * iopid_clamping.slx - IOPID controller with clamping anti-windup. It still has serious actuator saturation after using clamping anti-windup.
